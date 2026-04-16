@@ -1,0 +1,10 @@
+GrLivArea
+OverallQual
+LotArea
+BedroomAbvGr
+FullBath
+GarageCars
+YearBuilt
+TotalBsmtSF
+BldgType
+HouseStyle
